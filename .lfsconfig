@@ -1,0 +1,7 @@
+[lfs]
+	url = https://github.com/NOC-cloudy/Public.git/info/lfs
+	batch = true
+
+# Uncomment to set custom LFS endpoint:
+# [lfs "https://github.com/NOC-cloudy/Public.git/info/lfs"]
+# 	locksverify = true
