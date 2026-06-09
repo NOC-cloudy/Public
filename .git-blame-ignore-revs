@@ -1,0 +1,12 @@
+# .git-blame-ignore-revs
+# Commit hashes listed here will be ignored by git blame.
+# Use this to ignore bulk formatting commits, refactors, etc.
+#
+# Usage:
+#   git blame --ignore-revs-file .git-blame-ignore-revs <file>
+#
+# Or set permanently:
+#   git config blame.ignoreRevsFile .git-blame-ignore-revs
+
+# Example:
+# <commit-hash> # description
