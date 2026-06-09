@@ -1,0 +1,6 @@
+# [submodule "example"]
+# 	path = example
+# 	url = https://github.com/username/example.git
+[submodule "cloud"]
+	path = cloud
+	url = https://github.com/NOC-cloudy/cloud.git
